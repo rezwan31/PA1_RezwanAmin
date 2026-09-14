@@ -1,0 +1,16 @@
+\begin{table}[H]
+  \centering
+  \caption[Stichprobenumfang und Terminierungsrate je Bedingung]{Stichprobenumfang je Versuchsbedingung. „Läufe“ bezeichnet die Zahl der auswertbaren Einzelläufe (Aufgaben $\times$ Durchläufe) nach Abzug der Fehlläufe. Läufe mit fehlgeschlagener Sprachverifikation bleiben in der Primäranalyse enthalten und werden hier gesondert ausgewiesen. „Gekürzt“ sind Läufe, die das Token-Budget erreichen, ohne eine Antwort zu formulieren (\texttt{finish\_reason} = \texttt{length}); die „Terminierungsrate“ ist der Anteil der Läufe, die innerhalb des Budgets terminieren, mit 95-\%-Wilson-Konfidenzintervall. Sie wird als gleichrangige Qualitätskennzahl geführt, damit ein nicht terminierender Lauf nicht stillschweigend als falsche Antwort zählt. Quelle: Eigene Darstellung.}
+  \label{tab:stichprobe}
+  \footnotesize
+  \begin{tabular}{lL{2.6cm}rrrrrrr}
+    \toprule
+    \textbf{Nr.} & \textbf{Bedingung} & \makecell{\textbf{Auf-}\\\textbf{gaben}} & \makecell{\textbf{Durch-}\\\textbf{läufe}} & \textbf{Läufe} & \makecell{\textbf{Feh-}\\\textbf{ler}} & \makecell{\textbf{Sprachv.}\\\textbf{fehlg.}} & \makecell{\textbf{ge-}\\\textbf{kürzt}} & \textbf{Term. (\%)} \\
+    \midrule
+    1 & nativ Deutsch & 250 & 3 & 750 & 0 & 410 & 0 & 100,0 [99,5; 100,0] \\
+    2 & Englisch-Pivot & 250 & 3 & 750 & 0 & 0 & 1 & 99,9 [99,2; 100,0] \\
+    3 & gemischt & 250 & 3 & 750 & 0 & 0 & 0 & 100,0 [99,5; 100,0] \\
+    4 & native englische Referenz & 250 & 3 & 750 & 0 & 0 & 4 & 99,5 [98,6; 99,8] \\
+    \bottomrule
+  \end{tabular}
+\end{table}

@@ -1,0 +1,51 @@
+\begin{figure}[htbp]
+  \centering
+  \definecolor{bed1}{HTML}{0072B2}
+  \definecolor{bed2}{HTML}{D55E00}
+  \definecolor{bed3}{HTML}{009E73}
+  \definecolor{bed4}{HTML}{CC79A7}
+  \begin{tikzpicture}
+  \begin{axis}[
+    ybar=2pt, bar width=7pt,
+    width=0.95\textwidth, height=6.5cm,
+    ymin=0,
+    ylabel={Token je Lauf (Median, Ein- und Ausgabe)},
+    xlabel={Komplexitätsstufe (Zahl der Rechenschritte)},
+    xtick={0, 1, 2}, xticklabels={niedrig, mittel, hoch},
+    enlarge x limits=0.25,
+    legend style={at={(0.5,-0.32)}, anchor=north, legend columns=2,
+      draw=black!30, font=\small},
+    scaled y ticks=false,
+    /pgf/number format/.cd, use comma, 1000 sep={\,},
+    ymajorgrids=true, grid style={black!12},
+    tick label style={font=\small}, label style={font=\small},
+  ]
+    \addplot+[ybar, fill=bed1, draw=black!60,
+      postaction={pattern=north east lines, pattern color=black!35},
+      error bars/.cd, y dir=both, y explicit,
+      error bar style={black, thick}]
+      coordinates {(0,2687.50) -= (0,843.00) += (0,1503.00) (1,3907.50) -= (0,1443.75) += (0,1409.25) (2,4487.50) -= (0,1163.25) += (0,1817.50)};
+    \addlegendentry{1 -- nativ Deutsch}
+    \addplot+[ybar, fill=bed2, draw=black!60,
+      postaction={pattern=crosshatch, pattern color=black!35},
+      error bars/.cd, y dir=both, y explicit,
+      error bar style={black, thick}]
+      coordinates {(0,2080.00) -= (0,595.00) += (0,1276.00) (1,3394.00) -= (0,1182.00) += (0,3388.50) (2,5276.50) -= (0,2098.50) += (0,3905.50)};
+    \addlegendentry{2 -- Englisch-Pivot}
+    \addplot+[ybar, fill=bed3, draw=black!60,
+      postaction={pattern=dots, pattern color=black!35},
+      error bars/.cd, y dir=both, y explicit,
+      error bar style={black, thick}]
+      coordinates {(0,1629.00) -= (0,292.00) += (0,546.75) (1,2115.50) -= (0,539.00) += (0,1280.00) (2,3141.50) -= (0,1071.75) += (0,2278.75)};
+    \addlegendentry{3 -- gemischt}
+    \addplot+[ybar, fill=bed4, draw=black!60,
+      postaction={pattern=horizontal lines, pattern color=black!35},
+      error bars/.cd, y dir=both, y explicit,
+      error bar style={black, thick}]
+      coordinates {(0,1324.50) -= (0,362.25) += (0,1031.00) (1,1990.00) -= (0,645.00) += (0,2746.00) (2,3696.00) -= (0,1830.50) += (0,2200.50)};
+    \addlegendentry{4 -- native englische Referenz}
+  \end{axis}
+  \end{tikzpicture}
+  \caption[Token-Kosten je Bedingung und Komplexitätsstufe]{Token-Kosten je Einzellauf (Ein- und Ausgabe beider Verarbeitungsstufen) nach Versuchsbedingung und Komplexitätsstufe. Balken zeigen den Median, Fehlerbalken den Interquartilsabstand; Median statt Mittelwert, da die Verteilungen rechtsschief sind. Berücksichtigt sind nur die terminierenden Läufe (\texttt{finish\_reason} $\neq$ \texttt{length}); gekürzte Läufe sind rechtszensiert und ausgeschlossen. Die Aufspaltung nach Reasoning- und Übersetzungstoken zeigt Tabelle~\ref{tab:token}. Quelle: Eigene Darstellung.}
+  \label{abb:token}
+\end{figure}

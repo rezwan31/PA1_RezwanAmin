@@ -1,0 +1,23 @@
+\begin{table}[H]
+  \centering
+  \caption[Stratifizierung nach realisierter Reasoning-Sprache]{Sensitivitätsanalyse: Genauigkeit, Gesamt-Token und Gesamt-Latenz je Versuchsbedingung, aufgeteilt nach der \emph{tatsächlich} realisierten Reasoning-Sprache. „Sprachtreu“ umfasst die Läufe, deren dominierendes Sprachurteil der Zielsprache der Bedingung entspricht, „gedriftet“ die übrigen; das Kriterium ist das in \autoref{sec:metriken-pipeline} beschriebene Sprachurteil, keine nachträglich gesetzte Schwelle. Anders als die Primäranalyse (nach zugewiesener Bedingung) ist diese Aufteilung \emph{beobachtend}: Welche Läufe driften, ist nicht kontrolliert. Token und Latenz als Median [Interquartilsabstand] je Einzellauf; Genauigkeit mit 95-\%-Wilson-Konfidenzintervall; $n$ = Zahl der Läufe im Stratum. Anders als in \autoref{tab:token} und \autoref{tab:latenz} umfassen Token und Latenz hier auch gekürzte Läufe (am Token-Limit rechtszensiert), da das Stratum sonst je nach Bedingung zu klein würde; die um Kürzung bereinigten Kostenkennzahlen stehen dort. Ein leeres Stratum ($n=0$) ist ein Ergebnis, kein fehlender Wert. Quelle: Eigene Darstellung.}
+  \label{tab:stratifizierung}
+  \footnotesize
+  \begin{tabular}{lL{1.9cm}lrrrr}
+    \toprule
+    \textbf{Nr.} & \textbf{Bedingung} & \textbf{Stratum} & \textbf{$n$} & \makecell{\textbf{Genauig-}\\\textbf{keit (\%)}} & \makecell{\textbf{Token}\\\textbf{gesamt}} & \makecell{\textbf{Latenz}\\\textbf{gesamt (ms)}} \\
+    \midrule
+    1 & nativ Deutsch & sprachtreu & 340 & 97,1 [94,7; 98,4] & 2 480 [1 887; 3 459] & 64 228 [48 891; 91 116] \\
+     &  & gedriftet & 410 & 86,1 [82,4; 89,1] & 4 836 [3 503; 6 313] & 127 405 [91 340; 168 454] \\
+    \midrule
+    2 & Englisch-Pivot & sprachtreu & 750 & 91,3 [89,1; 93,1] & 3 158 [2 075; 6 176] & 75 059 [49 100; 155 184] \\
+     &  & gedriftet & 0 & -- & -- & -- \\
+    \midrule
+    3 & gemischt & sprachtreu & 750 & 89,9 [87,5; 91,8] & 2 051 [1 539; 3 418] & 53 352 [40 082; 89 565] \\
+     &  & gedriftet & 0 & -- & -- & -- \\
+    \midrule
+    4 & native englische Referenz & sprachtreu & 750 & 97,1 [95,6; 98,1] & 1 950 [1 275; 4 614] & 51 846 [33 883; 122 460] \\
+     &  & gedriftet & 0 & -- & -- & -- \\
+    \bottomrule
+  \end{tabular}
+\end{table}

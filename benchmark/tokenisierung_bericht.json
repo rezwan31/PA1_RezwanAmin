@@ -1,0 +1,2327 @@
+{
+  "erzeugt_utc": "2026-07-25T11:09:34.011646+00:00",
+  "zweck": "Tokenisierungsaufschlag des Deutschen gegenüber dem Englischen unter dem eingesetzten Tokenizer (Kap. 2.3 / 3.3 / 6.2)",
+  "verfahren": {
+    "modus": "server",
+    "beschreibung": "prompt_tokens am laufenden LM-Studio-Server (max_tokens=1), abzüglich des konstanten Template-Overheads (leerer Nutzerinhalt).",
+    "chat_template": true,
+    "template_overhead_tokens": 10,
+    "endpunkt": "http://localhost:1234/v1"
+  },
+  "modell": {
+    "model_id": "qwen3.5-9b",
+    "quantisierung": "Q6_K",
+    "format": "gguf",
+    "loaded_context_length": 65536,
+    "quelle": "http://localhost:1234/api/v0/models"
+  },
+  "material": {
+    "quelle": "MGSM-Aufgabentexte (de/en), positionstreu gepaart",
+    "n_aufgaben": 250,
+    "limit": null
+  },
+  "kennzahlen": {
+    "verhaeltnis_de_zu_en": {
+      "n": 250,
+      "median": 1.1523,
+      "q1": 1.0878,
+      "q3": 1.2199,
+      "min": 0.9038,
+      "max": 1.5946,
+      "mittel": 1.1583
+    },
+    "tokens_de": {
+      "n": 250,
+      "median": 66.0,
+      "q1": 49.0,
+      "q3": 85.75,
+      "min": 24,
+      "max": 161,
+      "mittel": 70.932,
+      "summe": 17733
+    },
+    "tokens_en": {
+      "n": 250,
+      "median": 57.0,
+      "q1": 44.0,
+      "q3": 73.0,
+      "min": 24,
+      "max": 134,
+      "mittel": 61.052,
+      "summe": 15263
+    },
+    "nach_komplexitaet": {
+      "niedrig": {
+        "n": 78,
+        "median_verhaeltnis": 1.1532,
+        "median_tokens_de": 56.0,
+        "median_tokens_en": 46.0
+      },
+      "mittel": {
+        "n": 116,
+        "median_verhaeltnis": 1.1563,
+        "median_tokens_de": 66.5,
+        "median_tokens_en": 57.5
+      },
+      "hoch": {
+        "n": 56,
+        "median_verhaeltnis": 1.1439,
+        "median_tokens_de": 76.5,
+        "median_tokens_en": 70.0
+      }
+    }
+  },
+  "je_aufgabe": [
+    {
+      "index": 0,
+      "task_id_de": "de-000",
+      "task_id_en": "en-000",
+      "stufe": "niedrig",
+      "tokens_de": 70,
+      "tokens_en": 65,
+      "verhaeltnis_de_en": 1.0769
+    },
+    {
+      "index": 1,
+      "task_id_de": "de-001",
+      "task_id_en": "en-001",
+      "stufe": "niedrig",
+      "tokens_de": 30,
+      "tokens_en": 26,
+      "verhaeltnis_de_en": 1.1538
+    },
+    {
+      "index": 2,
+      "task_id_de": "de-002",
+      "task_id_en": "en-002",
+      "stufe": "mittel",
+      "tokens_de": 61,
+      "tokens_en": 57,
+      "verhaeltnis_de_en": 1.0702
+    },
+    {
+      "index": 3,
+      "task_id_de": "de-003",
+      "task_id_en": "en-003",
+      "stufe": "niedrig",
+      "tokens_de": 42,
+      "tokens_en": 35,
+      "verhaeltnis_de_en": 1.2
+    },
+    {
+      "index": 4,
+      "task_id_de": "de-004",
+      "task_id_en": "en-004",
+      "stufe": "niedrig",
+      "tokens_de": 129,
+      "tokens_en": 111,
+      "verhaeltnis_de_en": 1.1622
+    },
+    {
+      "index": 5,
+      "task_id_de": "de-005",
+      "task_id_en": "en-005",
+      "stufe": "hoch",
+      "tokens_de": 60,
+      "tokens_en": 55,
+      "verhaeltnis_de_en": 1.0909
+    },
+    {
+      "index": 6,
+      "task_id_de": "de-006",
+      "task_id_en": "en-006",
+      "stufe": "mittel",
+      "tokens_de": 46,
+      "tokens_en": 41,
+      "verhaeltnis_de_en": 1.122
+    },
+    {
+      "index": 7,
+      "task_id_de": "de-007",
+      "task_id_en": "en-007",
+      "stufe": "mittel",
+      "tokens_de": 77,
+      "tokens_en": 70,
+      "verhaeltnis_de_en": 1.1
+    },
+    {
+      "index": 8,
+      "task_id_de": "de-008",
+      "task_id_en": "en-008",
+      "stufe": "hoch",
+      "tokens_de": 126,
+      "tokens_en": 104,
+      "verhaeltnis_de_en": 1.2115
+    },
+    {
+      "index": 9,
+      "task_id_de": "de-009",
+      "task_id_en": "en-009",
+      "stufe": "hoch",
+      "tokens_de": 66,
+      "tokens_en": 60,
+      "verhaeltnis_de_en": 1.1
+    },
+    {
+      "index": 10,
+      "task_id_de": "de-010",
+      "task_id_en": "en-010",
+      "stufe": "hoch",
+      "tokens_de": 65,
+      "tokens_en": 60,
+      "verhaeltnis_de_en": 1.0833
+    },
+    {
+      "index": 11,
+      "task_id_de": "de-011",
+      "task_id_en": "en-011",
+      "stufe": "mittel",
+      "tokens_de": 96,
+      "tokens_en": 65,
+      "verhaeltnis_de_en": 1.4769
+    },
+    {
+      "index": 12,
+      "task_id_de": "de-012",
+      "task_id_en": "en-012",
+      "stufe": "mittel",
+      "tokens_de": 85,
+      "tokens_en": 67,
+      "verhaeltnis_de_en": 1.2687
+    },
+    {
+      "index": 13,
+      "task_id_de": "de-013",
+      "task_id_en": "en-013",
+      "stufe": "mittel",
+      "tokens_de": 66,
+      "tokens_en": 58,
+      "verhaeltnis_de_en": 1.1379
+    },
+    {
+      "index": 14,
+      "task_id_de": "de-014",
+      "task_id_en": "en-014",
+      "stufe": "hoch",
+      "tokens_de": 60,
+      "tokens_en": 52,
+      "verhaeltnis_de_en": 1.1538
+    },
+    {
+      "index": 15,
+      "task_id_de": "de-015",
+      "task_id_en": "en-015",
+      "stufe": "mittel",
+      "tokens_de": 111,
+      "tokens_en": 94,
+      "verhaeltnis_de_en": 1.1809
+    },
+    {
+      "index": 16,
+      "task_id_de": "de-016",
+      "task_id_en": "en-016",
+      "stufe": "mittel",
+      "tokens_de": 58,
+      "tokens_en": 53,
+      "verhaeltnis_de_en": 1.0943
+    },
+    {
+      "index": 17,
+      "task_id_de": "de-017",
+      "task_id_en": "en-017",
+      "stufe": "mittel",
+      "tokens_de": 68,
+      "tokens_en": 58,
+      "verhaeltnis_de_en": 1.1724
+    },
+    {
+      "index": 18,
+      "task_id_de": "de-018",
+      "task_id_en": "en-018",
+      "stufe": "mittel",
+      "tokens_de": 35,
+      "tokens_en": 29,
+      "verhaeltnis_de_en": 1.2069
+    },
+    {
+      "index": 19,
+      "task_id_de": "de-019",
+      "task_id_en": "en-019",
+      "stufe": "mittel",
+      "tokens_de": 79,
+      "tokens_en": 65,
+      "verhaeltnis_de_en": 1.2154
+    },
+    {
+      "index": 20,
+      "task_id_de": "de-020",
+      "task_id_en": "en-020",
+      "stufe": "mittel",
+      "tokens_de": 72,
+      "tokens_en": 63,
+      "verhaeltnis_de_en": 1.1429
+    },
+    {
+      "index": 21,
+      "task_id_de": "de-021",
+      "task_id_en": "en-021",
+      "stufe": "niedrig",
+      "tokens_de": 46,
+      "tokens_en": 46,
+      "verhaeltnis_de_en": 1.0
+    },
+    {
+      "index": 22,
+      "task_id_de": "de-022",
+      "task_id_en": "en-022",
+      "stufe": "mittel",
+      "tokens_de": 51,
+      "tokens_en": 55,
+      "verhaeltnis_de_en": 0.9273
+    },
+    {
+      "index": 23,
+      "task_id_de": "de-023",
+      "task_id_en": "en-023",
+      "stufe": "niedrig",
+      "tokens_de": 50,
+      "tokens_en": 40,
+      "verhaeltnis_de_en": 1.25
+    },
+    {
+      "index": 24,
+      "task_id_de": "de-024",
+      "task_id_en": "en-024",
+      "stufe": "mittel",
+      "tokens_de": 46,
+      "tokens_en": 39,
+      "verhaeltnis_de_en": 1.1795
+    },
+    {
+      "index": 25,
+      "task_id_de": "de-025",
+      "task_id_en": "en-025",
+      "stufe": "hoch",
+      "tokens_de": 90,
+      "tokens_en": 67,
+      "verhaeltnis_de_en": 1.3433
+    },
+    {
+      "index": 26,
+      "task_id_de": "de-026",
+      "task_id_en": "en-026",
+      "stufe": "niedrig",
+      "tokens_de": 70,
+      "tokens_en": 69,
+      "verhaeltnis_de_en": 1.0145
+    },
+    {
+      "index": 27,
+      "task_id_de": "de-027",
+      "task_id_en": "en-027",
+      "stufe": "niedrig",
+      "tokens_de": 58,
+      "tokens_en": 57,
+      "verhaeltnis_de_en": 1.0175
+    },
+    {
+      "index": 28,
+      "task_id_de": "de-028",
+      "task_id_en": "en-028",
+      "stufe": "niedrig",
+      "tokens_de": 63,
+      "tokens_en": 50,
+      "verhaeltnis_de_en": 1.26
+    },
+    {
+      "index": 29,
+      "task_id_de": "de-029",
+      "task_id_en": "en-029",
+      "stufe": "mittel",
+      "tokens_de": 81,
+      "tokens_en": 69,
+      "verhaeltnis_de_en": 1.1739
+    },
+    {
+      "index": 30,
+      "task_id_de": "de-030",
+      "task_id_en": "en-030",
+      "stufe": "mittel",
+      "tokens_de": 42,
+      "tokens_en": 39,
+      "verhaeltnis_de_en": 1.0769
+    },
+    {
+      "index": 31,
+      "task_id_de": "de-031",
+      "task_id_en": "en-031",
+      "stufe": "mittel",
+      "tokens_de": 76,
+      "tokens_en": 63,
+      "verhaeltnis_de_en": 1.2063
+    },
+    {
+      "index": 32,
+      "task_id_de": "de-032",
+      "task_id_en": "en-032",
+      "stufe": "niedrig",
+      "tokens_de": 45,
+      "tokens_en": 41,
+      "verhaeltnis_de_en": 1.0976
+    },
+    {
+      "index": 33,
+      "task_id_de": "de-033",
+      "task_id_en": "en-033",
+      "stufe": "hoch",
+      "tokens_de": 35,
+      "tokens_en": 31,
+      "verhaeltnis_de_en": 1.129
+    },
+    {
+      "index": 34,
+      "task_id_de": "de-034",
+      "task_id_en": "en-034",
+      "stufe": "mittel",
+      "tokens_de": 53,
+      "tokens_en": 41,
+      "verhaeltnis_de_en": 1.2927
+    },
+    {
+      "index": 35,
+      "task_id_de": "de-035",
+      "task_id_en": "en-035",
+      "stufe": "mittel",
+      "tokens_de": 49,
+      "tokens_en": 52,
+      "verhaeltnis_de_en": 0.9423
+    },
+    {
+      "index": 36,
+      "task_id_de": "de-036",
+      "task_id_en": "en-036",
+      "stufe": "mittel",
+      "tokens_de": 49,
+      "tokens_en": 42,
+      "verhaeltnis_de_en": 1.1667
+    },
+    {
+      "index": 37,
+      "task_id_de": "de-037",
+      "task_id_en": "en-037",
+      "stufe": "mittel",
+      "tokens_de": 81,
+      "tokens_en": 63,
+      "verhaeltnis_de_en": 1.2857
+    },
+    {
+      "index": 38,
+      "task_id_de": "de-038",
+      "task_id_en": "en-038",
+      "stufe": "hoch",
+      "tokens_de": 43,
+      "tokens_en": 44,
+      "verhaeltnis_de_en": 0.9773
+    },
+    {
+      "index": 39,
+      "task_id_de": "de-039",
+      "task_id_en": "en-039",
+      "stufe": "hoch",
+      "tokens_de": 70,
+      "tokens_en": 73,
+      "verhaeltnis_de_en": 0.9589
+    },
+    {
+      "index": 40,
+      "task_id_de": "de-040",
+      "task_id_en": "en-040",
+      "stufe": "niedrig",
+      "tokens_de": 42,
+      "tokens_en": 44,
+      "verhaeltnis_de_en": 0.9545
+    },
+    {
+      "index": 41,
+      "task_id_de": "de-041",
+      "task_id_en": "en-041",
+      "stufe": "niedrig",
+      "tokens_de": 161,
+      "tokens_en": 127,
+      "verhaeltnis_de_en": 1.2677
+    },
+    {
+      "index": 42,
+      "task_id_de": "de-042",
+      "task_id_en": "en-042",
+      "stufe": "niedrig",
+      "tokens_de": 83,
+      "tokens_en": 82,
+      "verhaeltnis_de_en": 1.0122
+    },
+    {
+      "index": 43,
+      "task_id_de": "de-043",
+      "task_id_en": "en-043",
+      "stufe": "mittel",
+      "tokens_de": 72,
+      "tokens_en": 61,
+      "verhaeltnis_de_en": 1.1803
+    },
+    {
+      "index": 44,
+      "task_id_de": "de-044",
+      "task_id_en": "en-044",
+      "stufe": "mittel",
+      "tokens_de": 89,
+      "tokens_en": 77,
+      "verhaeltnis_de_en": 1.1558
+    },
+    {
+      "index": 45,
+      "task_id_de": "de-045",
+      "task_id_en": "en-045",
+      "stufe": "hoch",
+      "tokens_de": 111,
+      "tokens_en": 94,
+      "verhaeltnis_de_en": 1.1809
+    },
+    {
+      "index": 46,
+      "task_id_de": "de-046",
+      "task_id_en": "en-046",
+      "stufe": "mittel",
+      "tokens_de": 122,
+      "tokens_en": 94,
+      "verhaeltnis_de_en": 1.2979
+    },
+    {
+      "index": 47,
+      "task_id_de": "de-047",
+      "task_id_en": "en-047",
+      "stufe": "hoch",
+      "tokens_de": 74,
+      "tokens_en": 50,
+      "verhaeltnis_de_en": 1.48
+    },
+    {
+      "index": 48,
+      "task_id_de": "de-048",
+      "task_id_en": "en-048",
+      "stufe": "niedrig",
+      "tokens_de": 49,
+      "tokens_en": 37,
+      "verhaeltnis_de_en": 1.3243
+    },
+    {
+      "index": 49,
+      "task_id_de": "de-049",
+      "task_id_en": "en-049",
+      "stufe": "mittel",
+      "tokens_de": 47,
+      "tokens_en": 43,
+      "verhaeltnis_de_en": 1.093
+    },
+    {
+      "index": 50,
+      "task_id_de": "de-050",
+      "task_id_en": "en-050",
+      "stufe": "mittel",
+      "tokens_de": 45,
+      "tokens_en": 37,
+      "verhaeltnis_de_en": 1.2162
+    },
+    {
+      "index": 51,
+      "task_id_de": "de-051",
+      "task_id_en": "en-051",
+      "stufe": "mittel",
+      "tokens_de": 53,
+      "tokens_en": 49,
+      "verhaeltnis_de_en": 1.0816
+    },
+    {
+      "index": 52,
+      "task_id_de": "de-052",
+      "task_id_en": "en-052",
+      "stufe": "mittel",
+      "tokens_de": 68,
+      "tokens_en": 62,
+      "verhaeltnis_de_en": 1.0968
+    },
+    {
+      "index": 53,
+      "task_id_de": "de-053",
+      "task_id_en": "en-053",
+      "stufe": "mittel",
+      "tokens_de": 107,
+      "tokens_en": 100,
+      "verhaeltnis_de_en": 1.07
+    },
+    {
+      "index": 54,
+      "task_id_de": "de-054",
+      "task_id_en": "en-054",
+      "stufe": "mittel",
+      "tokens_de": 107,
+      "tokens_en": 81,
+      "verhaeltnis_de_en": 1.321
+    },
+    {
+      "index": 55,
+      "task_id_de": "de-055",
+      "task_id_en": "en-055",
+      "stufe": "niedrig",
+      "tokens_de": 52,
+      "tokens_en": 50,
+      "verhaeltnis_de_en": 1.04
+    },
+    {
+      "index": 56,
+      "task_id_de": "de-056",
+      "task_id_en": "en-056",
+      "stufe": "niedrig",
+      "tokens_de": 59,
+      "tokens_en": 45,
+      "verhaeltnis_de_en": 1.3111
+    },
+    {
+      "index": 57,
+      "task_id_de": "de-057",
+      "task_id_en": "en-057",
+      "stufe": "niedrig",
+      "tokens_de": 98,
+      "tokens_en": 77,
+      "verhaeltnis_de_en": 1.2727
+    },
+    {
+      "index": 58,
+      "task_id_de": "de-058",
+      "task_id_en": "en-058",
+      "stufe": "mittel",
+      "tokens_de": 105,
+      "tokens_en": 84,
+      "verhaeltnis_de_en": 1.25
+    },
+    {
+      "index": 59,
+      "task_id_de": "de-059",
+      "task_id_en": "en-059",
+      "stufe": "niedrig",
+      "tokens_de": 39,
+      "tokens_en": 32,
+      "verhaeltnis_de_en": 1.2188
+    },
+    {
+      "index": 60,
+      "task_id_de": "de-060",
+      "task_id_en": "en-060",
+      "stufe": "mittel",
+      "tokens_de": 42,
+      "tokens_en": 38,
+      "verhaeltnis_de_en": 1.1053
+    },
+    {
+      "index": 61,
+      "task_id_de": "de-061",
+      "task_id_en": "en-061",
+      "stufe": "mittel",
+      "tokens_de": 76,
+      "tokens_en": 62,
+      "verhaeltnis_de_en": 1.2258
+    },
+    {
+      "index": 62,
+      "task_id_de": "de-062",
+      "task_id_en": "en-062",
+      "stufe": "mittel",
+      "tokens_de": 79,
+      "tokens_en": 68,
+      "verhaeltnis_de_en": 1.1618
+    },
+    {
+      "index": 63,
+      "task_id_de": "de-063",
+      "task_id_en": "en-063",
+      "stufe": "hoch",
+      "tokens_de": 79,
+      "tokens_en": 69,
+      "verhaeltnis_de_en": 1.1449
+    },
+    {
+      "index": 64,
+      "task_id_de": "de-064",
+      "task_id_en": "en-064",
+      "stufe": "niedrig",
+      "tokens_de": 109,
+      "tokens_en": 93,
+      "verhaeltnis_de_en": 1.172
+    },
+    {
+      "index": 65,
+      "task_id_de": "de-065",
+      "task_id_en": "en-065",
+      "stufe": "mittel",
+      "tokens_de": 53,
+      "tokens_en": 47,
+      "verhaeltnis_de_en": 1.1277
+    },
+    {
+      "index": 66,
+      "task_id_de": "de-066",
+      "task_id_en": "en-066",
+      "stufe": "hoch",
+      "tokens_de": 61,
+      "tokens_en": 58,
+      "verhaeltnis_de_en": 1.0517
+    },
+    {
+      "index": 67,
+      "task_id_de": "de-067",
+      "task_id_en": "en-067",
+      "stufe": "mittel",
+      "tokens_de": 64,
+      "tokens_en": 54,
+      "verhaeltnis_de_en": 1.1852
+    },
+    {
+      "index": 68,
+      "task_id_de": "de-068",
+      "task_id_en": "en-068",
+      "stufe": "mittel",
+      "tokens_de": 39,
+      "tokens_en": 37,
+      "verhaeltnis_de_en": 1.0541
+    },
+    {
+      "index": 69,
+      "task_id_de": "de-069",
+      "task_id_en": "en-069",
+      "stufe": "niedrig",
+      "tokens_de": 60,
+      "tokens_en": 52,
+      "verhaeltnis_de_en": 1.1538
+    },
+    {
+      "index": 70,
+      "task_id_de": "de-070",
+      "task_id_en": "en-070",
+      "stufe": "mittel",
+      "tokens_de": 60,
+      "tokens_en": 53,
+      "verhaeltnis_de_en": 1.1321
+    },
+    {
+      "index": 71,
+      "task_id_de": "de-071",
+      "task_id_en": "en-071",
+      "stufe": "niedrig",
+      "tokens_de": 50,
+      "tokens_en": 44,
+      "verhaeltnis_de_en": 1.1364
+    },
+    {
+      "index": 72,
+      "task_id_de": "de-072",
+      "task_id_en": "en-072",
+      "stufe": "mittel",
+      "tokens_de": 66,
+      "tokens_en": 50,
+      "verhaeltnis_de_en": 1.32
+    },
+    {
+      "index": 73,
+      "task_id_de": "de-073",
+      "task_id_en": "en-073",
+      "stufe": "mittel",
+      "tokens_de": 53,
+      "tokens_en": 45,
+      "verhaeltnis_de_en": 1.1778
+    },
+    {
+      "index": 74,
+      "task_id_de": "de-074",
+      "task_id_en": "en-074",
+      "stufe": "hoch",
+      "tokens_de": 151,
+      "tokens_en": 123,
+      "verhaeltnis_de_en": 1.2276
+    },
+    {
+      "index": 75,
+      "task_id_de": "de-075",
+      "task_id_en": "en-075",
+      "stufe": "hoch",
+      "tokens_de": 74,
+      "tokens_en": 66,
+      "verhaeltnis_de_en": 1.1212
+    },
+    {
+      "index": 76,
+      "task_id_de": "de-076",
+      "task_id_en": "en-076",
+      "stufe": "hoch",
+      "tokens_de": 100,
+      "tokens_en": 86,
+      "verhaeltnis_de_en": 1.1628
+    },
+    {
+      "index": 77,
+      "task_id_de": "de-077",
+      "task_id_en": "en-077",
+      "stufe": "mittel",
+      "tokens_de": 61,
+      "tokens_en": 45,
+      "verhaeltnis_de_en": 1.3556
+    },
+    {
+      "index": 78,
+      "task_id_de": "de-078",
+      "task_id_en": "en-078",
+      "stufe": "hoch",
+      "tokens_de": 55,
+      "tokens_en": 43,
+      "verhaeltnis_de_en": 1.2791
+    },
+    {
+      "index": 79,
+      "task_id_de": "de-079",
+      "task_id_en": "en-079",
+      "stufe": "niedrig",
+      "tokens_de": 60,
+      "tokens_en": 48,
+      "verhaeltnis_de_en": 1.25
+    },
+    {
+      "index": 80,
+      "task_id_de": "de-080",
+      "task_id_en": "en-080",
+      "stufe": "mittel",
+      "tokens_de": 35,
+      "tokens_en": 35,
+      "verhaeltnis_de_en": 1.0
+    },
+    {
+      "index": 81,
+      "task_id_de": "de-081",
+      "task_id_en": "en-081",
+      "stufe": "mittel",
+      "tokens_de": 66,
+      "tokens_en": 59,
+      "verhaeltnis_de_en": 1.1186
+    },
+    {
+      "index": 82,
+      "task_id_de": "de-082",
+      "task_id_en": "en-082",
+      "stufe": "niedrig",
+      "tokens_de": 39,
+      "tokens_en": 30,
+      "verhaeltnis_de_en": 1.3
+    },
+    {
+      "index": 83,
+      "task_id_de": "de-083",
+      "task_id_en": "en-083",
+      "stufe": "niedrig",
+      "tokens_de": 38,
+      "tokens_en": 32,
+      "verhaeltnis_de_en": 1.1875
+    },
+    {
+      "index": 84,
+      "task_id_de": "de-084",
+      "task_id_en": "en-084",
+      "stufe": "hoch",
+      "tokens_de": 24,
+      "tokens_en": 24,
+      "verhaeltnis_de_en": 1.0
+    },
+    {
+      "index": 85,
+      "task_id_de": "de-085",
+      "task_id_en": "en-085",
+      "stufe": "mittel",
+      "tokens_de": 92,
+      "tokens_en": 83,
+      "verhaeltnis_de_en": 1.1084
+    },
+    {
+      "index": 86,
+      "task_id_de": "de-086",
+      "task_id_en": "en-086",
+      "stufe": "mittel",
+      "tokens_de": 103,
+      "tokens_en": 88,
+      "verhaeltnis_de_en": 1.1705
+    },
+    {
+      "index": 87,
+      "task_id_de": "de-087",
+      "task_id_en": "en-087",
+      "stufe": "mittel",
+      "tokens_de": 82,
+      "tokens_en": 79,
+      "verhaeltnis_de_en": 1.038
+    },
+    {
+      "index": 88,
+      "task_id_de": "de-088",
+      "task_id_en": "en-088",
+      "stufe": "mittel",
+      "tokens_de": 42,
+      "tokens_en": 38,
+      "verhaeltnis_de_en": 1.1053
+    },
+    {
+      "index": 89,
+      "task_id_de": "de-089",
+      "task_id_en": "en-089",
+      "stufe": "niedrig",
+      "tokens_de": 61,
+      "tokens_en": 50,
+      "verhaeltnis_de_en": 1.22
+    },
+    {
+      "index": 90,
+      "task_id_de": "de-090",
+      "task_id_en": "en-090",
+      "stufe": "mittel",
+      "tokens_de": 96,
+      "tokens_en": 86,
+      "verhaeltnis_de_en": 1.1163
+    },
+    {
+      "index": 91,
+      "task_id_de": "de-091",
+      "task_id_en": "en-091",
+      "stufe": "mittel",
+      "tokens_de": 35,
+      "tokens_en": 36,
+      "verhaeltnis_de_en": 0.9722
+    },
+    {
+      "index": 92,
+      "task_id_de": "de-092",
+      "task_id_en": "en-092",
+      "stufe": "mittel",
+      "tokens_de": 59,
+      "tokens_en": 51,
+      "verhaeltnis_de_en": 1.1569
+    },
+    {
+      "index": 93,
+      "task_id_de": "de-093",
+      "task_id_en": "en-093",
+      "stufe": "mittel",
+      "tokens_de": 97,
+      "tokens_en": 84,
+      "verhaeltnis_de_en": 1.1548
+    },
+    {
+      "index": 94,
+      "task_id_de": "de-094",
+      "task_id_en": "en-094",
+      "stufe": "mittel",
+      "tokens_de": 57,
+      "tokens_en": 51,
+      "verhaeltnis_de_en": 1.1176
+    },
+    {
+      "index": 95,
+      "task_id_de": "de-095",
+      "task_id_en": "en-095",
+      "stufe": "mittel",
+      "tokens_de": 46,
+      "tokens_en": 42,
+      "verhaeltnis_de_en": 1.0952
+    },
+    {
+      "index": 96,
+      "task_id_de": "de-096",
+      "task_id_en": "en-096",
+      "stufe": "niedrig",
+      "tokens_de": 40,
+      "tokens_en": 32,
+      "verhaeltnis_de_en": 1.25
+    },
+    {
+      "index": 97,
+      "task_id_de": "de-097",
+      "task_id_en": "en-097",
+      "stufe": "mittel",
+      "tokens_de": 68,
+      "tokens_en": 54,
+      "verhaeltnis_de_en": 1.2593
+    },
+    {
+      "index": 98,
+      "task_id_de": "de-098",
+      "task_id_en": "en-098",
+      "stufe": "niedrig",
+      "tokens_de": 100,
+      "tokens_en": 96,
+      "verhaeltnis_de_en": 1.0417
+    },
+    {
+      "index": 99,
+      "task_id_de": "de-099",
+      "task_id_en": "en-099",
+      "stufe": "mittel",
+      "tokens_de": 100,
+      "tokens_en": 82,
+      "verhaeltnis_de_en": 1.2195
+    },
+    {
+      "index": 100,
+      "task_id_de": "de-100",
+      "task_id_en": "en-100",
+      "stufe": "hoch",
+      "tokens_de": 116,
+      "tokens_en": 95,
+      "verhaeltnis_de_en": 1.2211
+    },
+    {
+      "index": 101,
+      "task_id_de": "de-101",
+      "task_id_en": "en-101",
+      "stufe": "mittel",
+      "tokens_de": 79,
+      "tokens_en": 77,
+      "verhaeltnis_de_en": 1.026
+    },
+    {
+      "index": 102,
+      "task_id_de": "de-102",
+      "task_id_en": "en-102",
+      "stufe": "mittel",
+      "tokens_de": 77,
+      "tokens_en": 65,
+      "verhaeltnis_de_en": 1.1846
+    },
+    {
+      "index": 103,
+      "task_id_de": "de-103",
+      "task_id_en": "en-103",
+      "stufe": "niedrig",
+      "tokens_de": 83,
+      "tokens_en": 64,
+      "verhaeltnis_de_en": 1.2969
+    },
+    {
+      "index": 104,
+      "task_id_de": "de-104",
+      "task_id_en": "en-104",
+      "stufe": "mittel",
+      "tokens_de": 49,
+      "tokens_en": 48,
+      "verhaeltnis_de_en": 1.0208
+    },
+    {
+      "index": 105,
+      "task_id_de": "de-105",
+      "task_id_en": "en-105",
+      "stufe": "niedrig",
+      "tokens_de": 30,
+      "tokens_en": 30,
+      "verhaeltnis_de_en": 1.0
+    },
+    {
+      "index": 106,
+      "task_id_de": "de-106",
+      "task_id_en": "en-106",
+      "stufe": "hoch",
+      "tokens_de": 48,
+      "tokens_en": 44,
+      "verhaeltnis_de_en": 1.0909
+    },
+    {
+      "index": 107,
+      "task_id_de": "de-107",
+      "task_id_en": "en-107",
+      "stufe": "hoch",
+      "tokens_de": 137,
+      "tokens_en": 115,
+      "verhaeltnis_de_en": 1.1913
+    },
+    {
+      "index": 108,
+      "task_id_de": "de-108",
+      "task_id_en": "en-108",
+      "stufe": "mittel",
+      "tokens_de": 97,
+      "tokens_en": 80,
+      "verhaeltnis_de_en": 1.2125
+    },
+    {
+      "index": 109,
+      "task_id_de": "de-109",
+      "task_id_en": "en-109",
+      "stufe": "mittel",
+      "tokens_de": 73,
+      "tokens_en": 61,
+      "verhaeltnis_de_en": 1.1967
+    },
+    {
+      "index": 110,
+      "task_id_de": "de-110",
+      "task_id_en": "en-110",
+      "stufe": "mittel",
+      "tokens_de": 89,
+      "tokens_en": 87,
+      "verhaeltnis_de_en": 1.023
+    },
+    {
+      "index": 111,
+      "task_id_de": "de-111",
+      "task_id_en": "en-111",
+      "stufe": "mittel",
+      "tokens_de": 84,
+      "tokens_en": 70,
+      "verhaeltnis_de_en": 1.2
+    },
+    {
+      "index": 112,
+      "task_id_de": "de-112",
+      "task_id_en": "en-112",
+      "stufe": "niedrig",
+      "tokens_de": 73,
+      "tokens_en": 62,
+      "verhaeltnis_de_en": 1.1774
+    },
+    {
+      "index": 113,
+      "task_id_de": "de-113",
+      "task_id_en": "en-113",
+      "stufe": "niedrig",
+      "tokens_de": 32,
+      "tokens_en": 30,
+      "verhaeltnis_de_en": 1.0667
+    },
+    {
+      "index": 114,
+      "task_id_de": "de-114",
+      "task_id_en": "en-114",
+      "stufe": "niedrig",
+      "tokens_de": 88,
+      "tokens_en": 81,
+      "verhaeltnis_de_en": 1.0864
+    },
+    {
+      "index": 115,
+      "task_id_de": "de-115",
+      "task_id_en": "en-115",
+      "stufe": "hoch",
+      "tokens_de": 118,
+      "tokens_en": 93,
+      "verhaeltnis_de_en": 1.2688
+    },
+    {
+      "index": 116,
+      "task_id_de": "de-116",
+      "task_id_en": "en-116",
+      "stufe": "niedrig",
+      "tokens_de": 65,
+      "tokens_en": 52,
+      "verhaeltnis_de_en": 1.25
+    },
+    {
+      "index": 117,
+      "task_id_de": "de-117",
+      "task_id_en": "en-117",
+      "stufe": "niedrig",
+      "tokens_de": 31,
+      "tokens_en": 30,
+      "verhaeltnis_de_en": 1.0333
+    },
+    {
+      "index": 118,
+      "task_id_de": "de-118",
+      "task_id_en": "en-118",
+      "stufe": "mittel",
+      "tokens_de": 86,
+      "tokens_en": 73,
+      "verhaeltnis_de_en": 1.1781
+    },
+    {
+      "index": 119,
+      "task_id_de": "de-119",
+      "task_id_en": "en-119",
+      "stufe": "hoch",
+      "tokens_de": 92,
+      "tokens_en": 83,
+      "verhaeltnis_de_en": 1.1084
+    },
+    {
+      "index": 120,
+      "task_id_de": "de-120",
+      "task_id_en": "en-120",
+      "stufe": "niedrig",
+      "tokens_de": 40,
+      "tokens_en": 41,
+      "verhaeltnis_de_en": 0.9756
+    },
+    {
+      "index": 121,
+      "task_id_de": "de-121",
+      "task_id_en": "en-121",
+      "stufe": "mittel",
+      "tokens_de": 64,
+      "tokens_en": 53,
+      "verhaeltnis_de_en": 1.2075
+    },
+    {
+      "index": 122,
+      "task_id_de": "de-122",
+      "task_id_en": "en-122",
+      "stufe": "hoch",
+      "tokens_de": 67,
+      "tokens_en": 61,
+      "verhaeltnis_de_en": 1.0984
+    },
+    {
+      "index": 123,
+      "task_id_de": "de-123",
+      "task_id_en": "en-123",
+      "stufe": "mittel",
+      "tokens_de": 40,
+      "tokens_en": 37,
+      "verhaeltnis_de_en": 1.0811
+    },
+    {
+      "index": 124,
+      "task_id_de": "de-124",
+      "task_id_en": "en-124",
+      "stufe": "niedrig",
+      "tokens_de": 92,
+      "tokens_en": 70,
+      "verhaeltnis_de_en": 1.3143
+    },
+    {
+      "index": 125,
+      "task_id_de": "de-125",
+      "task_id_en": "en-125",
+      "stufe": "niedrig",
+      "tokens_de": 131,
+      "tokens_en": 117,
+      "verhaeltnis_de_en": 1.1197
+    },
+    {
+      "index": 126,
+      "task_id_de": "de-126",
+      "task_id_en": "en-126",
+      "stufe": "niedrig",
+      "tokens_de": 69,
+      "tokens_en": 49,
+      "verhaeltnis_de_en": 1.4082
+    },
+    {
+      "index": 127,
+      "task_id_de": "de-127",
+      "task_id_en": "en-127",
+      "stufe": "niedrig",
+      "tokens_de": 35,
+      "tokens_en": 35,
+      "verhaeltnis_de_en": 1.0
+    },
+    {
+      "index": 128,
+      "task_id_de": "de-128",
+      "task_id_en": "en-128",
+      "stufe": "hoch",
+      "tokens_de": 101,
+      "tokens_en": 85,
+      "verhaeltnis_de_en": 1.1882
+    },
+    {
+      "index": 129,
+      "task_id_de": "de-129",
+      "task_id_en": "en-129",
+      "stufe": "mittel",
+      "tokens_de": 66,
+      "tokens_en": 63,
+      "verhaeltnis_de_en": 1.0476
+    },
+    {
+      "index": 130,
+      "task_id_de": "de-130",
+      "task_id_en": "en-130",
+      "stufe": "mittel",
+      "tokens_de": 71,
+      "tokens_en": 54,
+      "verhaeltnis_de_en": 1.3148
+    },
+    {
+      "index": 131,
+      "task_id_de": "de-131",
+      "task_id_en": "en-131",
+      "stufe": "niedrig",
+      "tokens_de": 36,
+      "tokens_en": 34,
+      "verhaeltnis_de_en": 1.0588
+    },
+    {
+      "index": 132,
+      "task_id_de": "de-132",
+      "task_id_en": "en-132",
+      "stufe": "mittel",
+      "tokens_de": 65,
+      "tokens_en": 58,
+      "verhaeltnis_de_en": 1.1207
+    },
+    {
+      "index": 133,
+      "task_id_de": "de-133",
+      "task_id_en": "en-133",
+      "stufe": "mittel",
+      "tokens_de": 57,
+      "tokens_en": 46,
+      "verhaeltnis_de_en": 1.2391
+    },
+    {
+      "index": 134,
+      "task_id_de": "de-134",
+      "task_id_en": "en-134",
+      "stufe": "niedrig",
+      "tokens_de": 33,
+      "tokens_en": 28,
+      "verhaeltnis_de_en": 1.1786
+    },
+    {
+      "index": 135,
+      "task_id_de": "de-135",
+      "task_id_en": "en-135",
+      "stufe": "mittel",
+      "tokens_de": 51,
+      "tokens_en": 46,
+      "verhaeltnis_de_en": 1.1087
+    },
+    {
+      "index": 136,
+      "task_id_de": "de-136",
+      "task_id_en": "en-136",
+      "stufe": "niedrig",
+      "tokens_de": 53,
+      "tokens_en": 44,
+      "verhaeltnis_de_en": 1.2045
+    },
+    {
+      "index": 137,
+      "task_id_de": "de-137",
+      "task_id_en": "en-137",
+      "stufe": "hoch",
+      "tokens_de": 86,
+      "tokens_en": 75,
+      "verhaeltnis_de_en": 1.1467
+    },
+    {
+      "index": 138,
+      "task_id_de": "de-138",
+      "task_id_en": "en-138",
+      "stufe": "hoch",
+      "tokens_de": 87,
+      "tokens_en": 73,
+      "verhaeltnis_de_en": 1.1918
+    },
+    {
+      "index": 139,
+      "task_id_de": "de-139",
+      "task_id_en": "en-139",
+      "stufe": "niedrig",
+      "tokens_de": 61,
+      "tokens_en": 46,
+      "verhaeltnis_de_en": 1.3261
+    },
+    {
+      "index": 140,
+      "task_id_de": "de-140",
+      "task_id_en": "en-140",
+      "stufe": "mittel",
+      "tokens_de": 42,
+      "tokens_en": 39,
+      "verhaeltnis_de_en": 1.0769
+    },
+    {
+      "index": 141,
+      "task_id_de": "de-141",
+      "task_id_en": "en-141",
+      "stufe": "hoch",
+      "tokens_de": 48,
+      "tokens_en": 40,
+      "verhaeltnis_de_en": 1.2
+    },
+    {
+      "index": 142,
+      "task_id_de": "de-142",
+      "task_id_en": "en-142",
+      "stufe": "niedrig",
+      "tokens_de": 53,
+      "tokens_en": 46,
+      "verhaeltnis_de_en": 1.1522
+    },
+    {
+      "index": 143,
+      "task_id_de": "de-143",
+      "task_id_en": "en-143",
+      "stufe": "mittel",
+      "tokens_de": 64,
+      "tokens_en": 57,
+      "verhaeltnis_de_en": 1.1228
+    },
+    {
+      "index": 144,
+      "task_id_de": "de-144",
+      "task_id_en": "en-144",
+      "stufe": "hoch",
+      "tokens_de": 159,
+      "tokens_en": 133,
+      "verhaeltnis_de_en": 1.1955
+    },
+    {
+      "index": 145,
+      "task_id_de": "de-145",
+      "task_id_en": "en-145",
+      "stufe": "mittel",
+      "tokens_de": 50,
+      "tokens_en": 48,
+      "verhaeltnis_de_en": 1.0417
+    },
+    {
+      "index": 146,
+      "task_id_de": "de-146",
+      "task_id_en": "en-146",
+      "stufe": "mittel",
+      "tokens_de": 90,
+      "tokens_en": 82,
+      "verhaeltnis_de_en": 1.0976
+    },
+    {
+      "index": 147,
+      "task_id_de": "de-147",
+      "task_id_en": "en-147",
+      "stufe": "mittel",
+      "tokens_de": 154,
+      "tokens_en": 125,
+      "verhaeltnis_de_en": 1.232
+    },
+    {
+      "index": 148,
+      "task_id_de": "de-148",
+      "task_id_en": "en-148",
+      "stufe": "niedrig",
+      "tokens_de": 71,
+      "tokens_en": 67,
+      "verhaeltnis_de_en": 1.0597
+    },
+    {
+      "index": 149,
+      "task_id_de": "de-149",
+      "task_id_en": "en-149",
+      "stufe": "niedrig",
+      "tokens_de": 45,
+      "tokens_en": 41,
+      "verhaeltnis_de_en": 1.0976
+    },
+    {
+      "index": 150,
+      "task_id_de": "de-150",
+      "task_id_en": "en-150",
+      "stufe": "hoch",
+      "tokens_de": 109,
+      "tokens_en": 93,
+      "verhaeltnis_de_en": 1.172
+    },
+    {
+      "index": 151,
+      "task_id_de": "de-151",
+      "task_id_en": "en-151",
+      "stufe": "hoch",
+      "tokens_de": 124,
+      "tokens_en": 91,
+      "verhaeltnis_de_en": 1.3626
+    },
+    {
+      "index": 152,
+      "task_id_de": "de-152",
+      "task_id_en": "en-152",
+      "stufe": "mittel",
+      "tokens_de": 50,
+      "tokens_en": 41,
+      "verhaeltnis_de_en": 1.2195
+    },
+    {
+      "index": 153,
+      "task_id_de": "de-153",
+      "task_id_en": "en-153",
+      "stufe": "hoch",
+      "tokens_de": 138,
+      "tokens_en": 103,
+      "verhaeltnis_de_en": 1.3398
+    },
+    {
+      "index": 154,
+      "task_id_de": "de-154",
+      "task_id_en": "en-154",
+      "stufe": "hoch",
+      "tokens_de": 70,
+      "tokens_en": 71,
+      "verhaeltnis_de_en": 0.9859
+    },
+    {
+      "index": 155,
+      "task_id_de": "de-155",
+      "task_id_en": "en-155",
+      "stufe": "hoch",
+      "tokens_de": 76,
+      "tokens_en": 73,
+      "verhaeltnis_de_en": 1.0411
+    },
+    {
+      "index": 156,
+      "task_id_de": "de-156",
+      "task_id_en": "en-156",
+      "stufe": "niedrig",
+      "tokens_de": 80,
+      "tokens_en": 74,
+      "verhaeltnis_de_en": 1.0811
+    },
+    {
+      "index": 157,
+      "task_id_de": "de-157",
+      "task_id_en": "en-157",
+      "stufe": "hoch",
+      "tokens_de": 112,
+      "tokens_en": 103,
+      "verhaeltnis_de_en": 1.0874
+    },
+    {
+      "index": 158,
+      "task_id_de": "de-158",
+      "task_id_en": "en-158",
+      "stufe": "mittel",
+      "tokens_de": 59,
+      "tokens_en": 51,
+      "verhaeltnis_de_en": 1.1569
+    },
+    {
+      "index": 159,
+      "task_id_de": "de-159",
+      "task_id_en": "en-159",
+      "stufe": "niedrig",
+      "tokens_de": 68,
+      "tokens_en": 59,
+      "verhaeltnis_de_en": 1.1525
+    },
+    {
+      "index": 160,
+      "task_id_de": "de-160",
+      "task_id_en": "en-160",
+      "stufe": "niedrig",
+      "tokens_de": 55,
+      "tokens_en": 55,
+      "verhaeltnis_de_en": 1.0
+    },
+    {
+      "index": 161,
+      "task_id_de": "de-161",
+      "task_id_en": "en-161",
+      "stufe": "hoch",
+      "tokens_de": 73,
+      "tokens_en": 72,
+      "verhaeltnis_de_en": 1.0139
+    },
+    {
+      "index": 162,
+      "task_id_de": "de-162",
+      "task_id_en": "en-162",
+      "stufe": "mittel",
+      "tokens_de": 48,
+      "tokens_en": 42,
+      "verhaeltnis_de_en": 1.1429
+    },
+    {
+      "index": 163,
+      "task_id_de": "de-163",
+      "task_id_en": "en-163",
+      "stufe": "mittel",
+      "tokens_de": 65,
+      "tokens_en": 56,
+      "verhaeltnis_de_en": 1.1607
+    },
+    {
+      "index": 164,
+      "task_id_de": "de-164",
+      "task_id_en": "en-164",
+      "stufe": "niedrig",
+      "tokens_de": 87,
+      "tokens_en": 68,
+      "verhaeltnis_de_en": 1.2794
+    },
+    {
+      "index": 165,
+      "task_id_de": "de-165",
+      "task_id_en": "en-165",
+      "stufe": "niedrig",
+      "tokens_de": 134,
+      "tokens_en": 117,
+      "verhaeltnis_de_en": 1.1453
+    },
+    {
+      "index": 166,
+      "task_id_de": "de-166",
+      "task_id_en": "en-166",
+      "stufe": "niedrig",
+      "tokens_de": 79,
+      "tokens_en": 60,
+      "verhaeltnis_de_en": 1.3167
+    },
+    {
+      "index": 167,
+      "task_id_de": "de-167",
+      "task_id_en": "en-167",
+      "stufe": "hoch",
+      "tokens_de": 31,
+      "tokens_en": 30,
+      "verhaeltnis_de_en": 1.0333
+    },
+    {
+      "index": 168,
+      "task_id_de": "de-168",
+      "task_id_en": "en-168",
+      "stufe": "niedrig",
+      "tokens_de": 33,
+      "tokens_en": 27,
+      "verhaeltnis_de_en": 1.2222
+    },
+    {
+      "index": 169,
+      "task_id_de": "de-169",
+      "task_id_en": "en-169",
+      "stufe": "mittel",
+      "tokens_de": 43,
+      "tokens_en": 31,
+      "verhaeltnis_de_en": 1.3871
+    },
+    {
+      "index": 170,
+      "task_id_de": "de-170",
+      "task_id_en": "en-170",
+      "stufe": "mittel",
+      "tokens_de": 63,
+      "tokens_en": 55,
+      "verhaeltnis_de_en": 1.1455
+    },
+    {
+      "index": 171,
+      "task_id_de": "de-171",
+      "task_id_en": "en-171",
+      "stufe": "mittel",
+      "tokens_de": 65,
+      "tokens_en": 56,
+      "verhaeltnis_de_en": 1.1607
+    },
+    {
+      "index": 172,
+      "task_id_de": "de-172",
+      "task_id_en": "en-172",
+      "stufe": "hoch",
+      "tokens_de": 66,
+      "tokens_en": 62,
+      "verhaeltnis_de_en": 1.0645
+    },
+    {
+      "index": 173,
+      "task_id_de": "de-173",
+      "task_id_en": "en-173",
+      "stufe": "mittel",
+      "tokens_de": 92,
+      "tokens_en": 78,
+      "verhaeltnis_de_en": 1.1795
+    },
+    {
+      "index": 174,
+      "task_id_de": "de-174",
+      "task_id_en": "en-174",
+      "stufe": "mittel",
+      "tokens_de": 124,
+      "tokens_en": 99,
+      "verhaeltnis_de_en": 1.2525
+    },
+    {
+      "index": 175,
+      "task_id_de": "de-175",
+      "task_id_en": "en-175",
+      "stufe": "hoch",
+      "tokens_de": 78,
+      "tokens_en": 65,
+      "verhaeltnis_de_en": 1.2
+    },
+    {
+      "index": 176,
+      "task_id_de": "de-176",
+      "task_id_en": "en-176",
+      "stufe": "niedrig",
+      "tokens_de": 49,
+      "tokens_en": 45,
+      "verhaeltnis_de_en": 1.0889
+    },
+    {
+      "index": 177,
+      "task_id_de": "de-177",
+      "task_id_en": "en-177",
+      "stufe": "hoch",
+      "tokens_de": 112,
+      "tokens_en": 93,
+      "verhaeltnis_de_en": 1.2043
+    },
+    {
+      "index": 178,
+      "task_id_de": "de-178",
+      "task_id_en": "en-178",
+      "stufe": "mittel",
+      "tokens_de": 51,
+      "tokens_en": 42,
+      "verhaeltnis_de_en": 1.2143
+    },
+    {
+      "index": 179,
+      "task_id_de": "de-179",
+      "task_id_en": "en-179",
+      "stufe": "niedrig",
+      "tokens_de": 47,
+      "tokens_en": 43,
+      "verhaeltnis_de_en": 1.093
+    },
+    {
+      "index": 180,
+      "task_id_de": "de-180",
+      "task_id_en": "en-180",
+      "stufe": "niedrig",
+      "tokens_de": 61,
+      "tokens_en": 49,
+      "verhaeltnis_de_en": 1.2449
+    },
+    {
+      "index": 181,
+      "task_id_de": "de-181",
+      "task_id_en": "en-181",
+      "stufe": "niedrig",
+      "tokens_de": 112,
+      "tokens_en": 95,
+      "verhaeltnis_de_en": 1.1789
+    },
+    {
+      "index": 182,
+      "task_id_de": "de-182",
+      "task_id_en": "en-182",
+      "stufe": "mittel",
+      "tokens_de": 40,
+      "tokens_en": 36,
+      "verhaeltnis_de_en": 1.1111
+    },
+    {
+      "index": 183,
+      "task_id_de": "de-183",
+      "task_id_en": "en-183",
+      "stufe": "mittel",
+      "tokens_de": 147,
+      "tokens_en": 134,
+      "verhaeltnis_de_en": 1.097
+    },
+    {
+      "index": 184,
+      "task_id_de": "de-184",
+      "task_id_en": "en-184",
+      "stufe": "mittel",
+      "tokens_de": 42,
+      "tokens_en": 41,
+      "verhaeltnis_de_en": 1.0244
+    },
+    {
+      "index": 185,
+      "task_id_de": "de-185",
+      "task_id_en": "en-185",
+      "stufe": "niedrig",
+      "tokens_de": 59,
+      "tokens_en": 40,
+      "verhaeltnis_de_en": 1.475
+    },
+    {
+      "index": 186,
+      "task_id_de": "de-186",
+      "task_id_en": "en-186",
+      "stufe": "hoch",
+      "tokens_de": 144,
+      "tokens_en": 116,
+      "verhaeltnis_de_en": 1.2414
+    },
+    {
+      "index": 187,
+      "task_id_de": "de-187",
+      "task_id_en": "en-187",
+      "stufe": "mittel",
+      "tokens_de": 47,
+      "tokens_en": 40,
+      "verhaeltnis_de_en": 1.175
+    },
+    {
+      "index": 188,
+      "task_id_de": "de-188",
+      "task_id_en": "en-188",
+      "stufe": "mittel",
+      "tokens_de": 92,
+      "tokens_en": 69,
+      "verhaeltnis_de_en": 1.3333
+    },
+    {
+      "index": 189,
+      "task_id_de": "de-189",
+      "task_id_en": "en-189",
+      "stufe": "mittel",
+      "tokens_de": 92,
+      "tokens_en": 68,
+      "verhaeltnis_de_en": 1.3529
+    },
+    {
+      "index": 190,
+      "task_id_de": "de-190",
+      "task_id_en": "en-190",
+      "stufe": "niedrig",
+      "tokens_de": 35,
+      "tokens_en": 29,
+      "verhaeltnis_de_en": 1.2069
+    },
+    {
+      "index": 191,
+      "task_id_de": "de-191",
+      "task_id_en": "en-191",
+      "stufe": "niedrig",
+      "tokens_de": 47,
+      "tokens_en": 37,
+      "verhaeltnis_de_en": 1.2703
+    },
+    {
+      "index": 192,
+      "task_id_de": "de-192",
+      "task_id_en": "en-192",
+      "stufe": "hoch",
+      "tokens_de": 57,
+      "tokens_en": 55,
+      "verhaeltnis_de_en": 1.0364
+    },
+    {
+      "index": 193,
+      "task_id_de": "de-193",
+      "task_id_en": "en-193",
+      "stufe": "mittel",
+      "tokens_de": 142,
+      "tokens_en": 121,
+      "verhaeltnis_de_en": 1.1736
+    },
+    {
+      "index": 194,
+      "task_id_de": "de-194",
+      "task_id_en": "en-194",
+      "stufe": "niedrig",
+      "tokens_de": 47,
+      "tokens_en": 41,
+      "verhaeltnis_de_en": 1.1463
+    },
+    {
+      "index": 195,
+      "task_id_de": "de-195",
+      "task_id_en": "en-195",
+      "stufe": "niedrig",
+      "tokens_de": 45,
+      "tokens_en": 40,
+      "verhaeltnis_de_en": 1.125
+    },
+    {
+      "index": 196,
+      "task_id_de": "de-196",
+      "task_id_en": "en-196",
+      "stufe": "niedrig",
+      "tokens_de": 42,
+      "tokens_en": 41,
+      "verhaeltnis_de_en": 1.0244
+    },
+    {
+      "index": 197,
+      "task_id_de": "de-197",
+      "task_id_en": "en-197",
+      "stufe": "niedrig",
+      "tokens_de": 47,
+      "tokens_en": 52,
+      "verhaeltnis_de_en": 0.9038
+    },
+    {
+      "index": 198,
+      "task_id_de": "de-198",
+      "task_id_en": "en-198",
+      "stufe": "hoch",
+      "tokens_de": 81,
+      "tokens_en": 76,
+      "verhaeltnis_de_en": 1.0658
+    },
+    {
+      "index": 199,
+      "task_id_de": "de-199",
+      "task_id_en": "en-199",
+      "stufe": "hoch",
+      "tokens_de": 89,
+      "tokens_en": 78,
+      "verhaeltnis_de_en": 1.141
+    },
+    {
+      "index": 200,
+      "task_id_de": "de-200",
+      "task_id_en": "en-200",
+      "stufe": "mittel",
+      "tokens_de": 51,
+      "tokens_en": 51,
+      "verhaeltnis_de_en": 1.0
+    },
+    {
+      "index": 201,
+      "task_id_de": "de-201",
+      "task_id_en": "en-201",
+      "stufe": "mittel",
+      "tokens_de": 78,
+      "tokens_en": 70,
+      "verhaeltnis_de_en": 1.1143
+    },
+    {
+      "index": 202,
+      "task_id_de": "de-202",
+      "task_id_en": "en-202",
+      "stufe": "niedrig",
+      "tokens_de": 63,
+      "tokens_en": 49,
+      "verhaeltnis_de_en": 1.2857
+    },
+    {
+      "index": 203,
+      "task_id_de": "de-203",
+      "task_id_en": "en-203",
+      "stufe": "mittel",
+      "tokens_de": 119,
+      "tokens_en": 96,
+      "verhaeltnis_de_en": 1.2396
+    },
+    {
+      "index": 204,
+      "task_id_de": "de-204",
+      "task_id_en": "en-204",
+      "stufe": "mittel",
+      "tokens_de": 74,
+      "tokens_en": 60,
+      "verhaeltnis_de_en": 1.2333
+    },
+    {
+      "index": 205,
+      "task_id_de": "de-205",
+      "task_id_en": "en-205",
+      "stufe": "mittel",
+      "tokens_de": 100,
+      "tokens_en": 87,
+      "verhaeltnis_de_en": 1.1494
+    },
+    {
+      "index": 206,
+      "task_id_de": "de-206",
+      "task_id_en": "en-206",
+      "stufe": "hoch",
+      "tokens_de": 78,
+      "tokens_en": 78,
+      "verhaeltnis_de_en": 1.0
+    },
+    {
+      "index": 207,
+      "task_id_de": "de-207",
+      "task_id_en": "en-207",
+      "stufe": "mittel",
+      "tokens_de": 78,
+      "tokens_en": 56,
+      "verhaeltnis_de_en": 1.3929
+    },
+    {
+      "index": 208,
+      "task_id_de": "de-208",
+      "task_id_en": "en-208",
+      "stufe": "mittel",
+      "tokens_de": 68,
+      "tokens_en": 61,
+      "verhaeltnis_de_en": 1.1148
+    },
+    {
+      "index": 209,
+      "task_id_de": "de-209",
+      "task_id_en": "en-209",
+      "stufe": "hoch",
+      "tokens_de": 59,
+      "tokens_en": 37,
+      "verhaeltnis_de_en": 1.5946
+    },
+    {
+      "index": 210,
+      "task_id_de": "de-210",
+      "task_id_en": "en-210",
+      "stufe": "hoch",
+      "tokens_de": 125,
+      "tokens_en": 101,
+      "verhaeltnis_de_en": 1.2376
+    },
+    {
+      "index": 211,
+      "task_id_de": "de-211",
+      "task_id_en": "en-211",
+      "stufe": "hoch",
+      "tokens_de": 64,
+      "tokens_en": 56,
+      "verhaeltnis_de_en": 1.1429
+    },
+    {
+      "index": 212,
+      "task_id_de": "de-212",
+      "task_id_en": "en-212",
+      "stufe": "mittel",
+      "tokens_de": 56,
+      "tokens_en": 46,
+      "verhaeltnis_de_en": 1.2174
+    },
+    {
+      "index": 213,
+      "task_id_de": "de-213",
+      "task_id_en": "en-213",
+      "stufe": "mittel",
+      "tokens_de": 69,
+      "tokens_en": 61,
+      "verhaeltnis_de_en": 1.1311
+    },
+    {
+      "index": 214,
+      "task_id_de": "de-214",
+      "task_id_en": "en-214",
+      "stufe": "hoch",
+      "tokens_de": 70,
+      "tokens_en": 62,
+      "verhaeltnis_de_en": 1.129
+    },
+    {
+      "index": 215,
+      "task_id_de": "de-215",
+      "task_id_en": "en-215",
+      "stufe": "niedrig",
+      "tokens_de": 66,
+      "tokens_en": 60,
+      "verhaeltnis_de_en": 1.1
+    },
+    {
+      "index": 216,
+      "task_id_de": "de-216",
+      "task_id_en": "en-216",
+      "stufe": "mittel",
+      "tokens_de": 60,
+      "tokens_en": 54,
+      "verhaeltnis_de_en": 1.1111
+    },
+    {
+      "index": 217,
+      "task_id_de": "de-217",
+      "task_id_en": "en-217",
+      "stufe": "niedrig",
+      "tokens_de": 35,
+      "tokens_en": 33,
+      "verhaeltnis_de_en": 1.0606
+    },
+    {
+      "index": 218,
+      "task_id_de": "de-218",
+      "task_id_en": "en-218",
+      "stufe": "hoch",
+      "tokens_de": 49,
+      "tokens_en": 44,
+      "verhaeltnis_de_en": 1.1136
+    },
+    {
+      "index": 219,
+      "task_id_de": "de-219",
+      "task_id_en": "en-219",
+      "stufe": "hoch",
+      "tokens_de": 69,
+      "tokens_en": 58,
+      "verhaeltnis_de_en": 1.1897
+    },
+    {
+      "index": 220,
+      "task_id_de": "de-220",
+      "task_id_en": "en-220",
+      "stufe": "mittel",
+      "tokens_de": 67,
+      "tokens_en": 49,
+      "verhaeltnis_de_en": 1.3673
+    },
+    {
+      "index": 221,
+      "task_id_de": "de-221",
+      "task_id_en": "en-221",
+      "stufe": "mittel",
+      "tokens_de": 63,
+      "tokens_en": 61,
+      "verhaeltnis_de_en": 1.0328
+    },
+    {
+      "index": 222,
+      "task_id_de": "de-222",
+      "task_id_en": "en-222",
+      "stufe": "niedrig",
+      "tokens_de": 32,
+      "tokens_en": 29,
+      "verhaeltnis_de_en": 1.1034
+    },
+    {
+      "index": 223,
+      "task_id_de": "de-223",
+      "task_id_en": "en-223",
+      "stufe": "niedrig",
+      "tokens_de": 49,
+      "tokens_en": 45,
+      "verhaeltnis_de_en": 1.0889
+    },
+    {
+      "index": 224,
+      "task_id_de": "de-224",
+      "task_id_en": "en-224",
+      "stufe": "mittel",
+      "tokens_de": 76,
+      "tokens_en": 65,
+      "verhaeltnis_de_en": 1.1692
+    },
+    {
+      "index": 225,
+      "task_id_de": "de-225",
+      "task_id_en": "en-225",
+      "stufe": "niedrig",
+      "tokens_de": 71,
+      "tokens_en": 57,
+      "verhaeltnis_de_en": 1.2456
+    },
+    {
+      "index": 226,
+      "task_id_de": "de-226",
+      "task_id_en": "en-226",
+      "stufe": "mittel",
+      "tokens_de": 77,
+      "tokens_en": 68,
+      "verhaeltnis_de_en": 1.1324
+    },
+    {
+      "index": 227,
+      "task_id_de": "de-227",
+      "task_id_en": "en-227",
+      "stufe": "mittel",
+      "tokens_de": 138,
+      "tokens_en": 115,
+      "verhaeltnis_de_en": 1.2
+    },
+    {
+      "index": 228,
+      "task_id_de": "de-228",
+      "task_id_en": "en-228",
+      "stufe": "mittel",
+      "tokens_de": 60,
+      "tokens_en": 55,
+      "verhaeltnis_de_en": 1.0909
+    },
+    {
+      "index": 229,
+      "task_id_de": "de-229",
+      "task_id_en": "en-229",
+      "stufe": "mittel",
+      "tokens_de": 108,
+      "tokens_en": 87,
+      "verhaeltnis_de_en": 1.2414
+    },
+    {
+      "index": 230,
+      "task_id_de": "de-230",
+      "task_id_en": "en-230",
+      "stufe": "hoch",
+      "tokens_de": 63,
+      "tokens_en": 61,
+      "verhaeltnis_de_en": 1.0328
+    },
+    {
+      "index": 231,
+      "task_id_de": "de-231",
+      "task_id_en": "en-231",
+      "stufe": "niedrig",
+      "tokens_de": 72,
+      "tokens_en": 57,
+      "verhaeltnis_de_en": 1.2632
+    },
+    {
+      "index": 232,
+      "task_id_de": "de-232",
+      "task_id_en": "en-232",
+      "stufe": "niedrig",
+      "tokens_de": 57,
+      "tokens_en": 40,
+      "verhaeltnis_de_en": 1.425
+    },
+    {
+      "index": 233,
+      "task_id_de": "de-233",
+      "task_id_en": "en-233",
+      "stufe": "mittel",
+      "tokens_de": 57,
+      "tokens_en": 52,
+      "verhaeltnis_de_en": 1.0962
+    },
+    {
+      "index": 234,
+      "task_id_de": "de-234",
+      "task_id_en": "en-234",
+      "stufe": "mittel",
+      "tokens_de": 67,
+      "tokens_en": 52,
+      "verhaeltnis_de_en": 1.2885
+    },
+    {
+      "index": 235,
+      "task_id_de": "de-235",
+      "task_id_en": "en-235",
+      "stufe": "niedrig",
+      "tokens_de": 59,
+      "tokens_en": 56,
+      "verhaeltnis_de_en": 1.0536
+    },
+    {
+      "index": 236,
+      "task_id_de": "de-236",
+      "task_id_en": "en-236",
+      "stufe": "mittel",
+      "tokens_de": 78,
+      "tokens_en": 59,
+      "verhaeltnis_de_en": 1.322
+    },
+    {
+      "index": 237,
+      "task_id_de": "de-237",
+      "task_id_en": "en-237",
+      "stufe": "niedrig",
+      "tokens_de": 47,
+      "tokens_en": 45,
+      "verhaeltnis_de_en": 1.0444
+    },
+    {
+      "index": 238,
+      "task_id_de": "de-238",
+      "task_id_en": "en-238",
+      "stufe": "mittel",
+      "tokens_de": 42,
+      "tokens_en": 39,
+      "verhaeltnis_de_en": 1.0769
+    },
+    {
+      "index": 239,
+      "task_id_de": "de-239",
+      "task_id_en": "en-239",
+      "stufe": "mittel",
+      "tokens_de": 94,
+      "tokens_en": 88,
+      "verhaeltnis_de_en": 1.0682
+    },
+    {
+      "index": 240,
+      "task_id_de": "de-240",
+      "task_id_en": "en-240",
+      "stufe": "mittel",
+      "tokens_de": 41,
+      "tokens_en": 36,
+      "verhaeltnis_de_en": 1.1389
+    },
+    {
+      "index": 241,
+      "task_id_de": "de-241",
+      "task_id_en": "en-241",
+      "stufe": "niedrig",
+      "tokens_de": 35,
+      "tokens_en": 38,
+      "verhaeltnis_de_en": 0.9211
+    },
+    {
+      "index": 242,
+      "task_id_de": "de-242",
+      "task_id_en": "en-242",
+      "stufe": "hoch",
+      "tokens_de": 77,
+      "tokens_en": 67,
+      "verhaeltnis_de_en": 1.1493
+    },
+    {
+      "index": 243,
+      "task_id_de": "de-243",
+      "task_id_en": "en-243",
+      "stufe": "niedrig",
+      "tokens_de": 65,
+      "tokens_en": 63,
+      "verhaeltnis_de_en": 1.0317
+    },
+    {
+      "index": 244,
+      "task_id_de": "de-244",
+      "task_id_en": "en-244",
+      "stufe": "hoch",
+      "tokens_de": 86,
+      "tokens_en": 76,
+      "verhaeltnis_de_en": 1.1316
+    },
+    {
+      "index": 245,
+      "task_id_de": "de-245",
+      "task_id_en": "en-245",
+      "stufe": "mittel",
+      "tokens_de": 67,
+      "tokens_en": 65,
+      "verhaeltnis_de_en": 1.0308
+    },
+    {
+      "index": 246,
+      "task_id_de": "de-246",
+      "task_id_en": "en-246",
+      "stufe": "hoch",
+      "tokens_de": 106,
+      "tokens_en": 88,
+      "verhaeltnis_de_en": 1.2045
+    },
+    {
+      "index": 247,
+      "task_id_de": "de-247",
+      "task_id_en": "en-247",
+      "stufe": "niedrig",
+      "tokens_de": 98,
+      "tokens_en": 75,
+      "verhaeltnis_de_en": 1.3067
+    },
+    {
+      "index": 248,
+      "task_id_de": "de-248",
+      "task_id_en": "en-248",
+      "stufe": "niedrig",
+      "tokens_de": 43,
+      "tokens_en": 35,
+      "verhaeltnis_de_en": 1.2286
+    },
+    {
+      "index": 249,
+      "task_id_de": "de-249",
+      "task_id_en": "en-249",
+      "stufe": "hoch",
+      "tokens_de": 75,
+      "tokens_en": 66,
+      "verhaeltnis_de_en": 1.1364
+    }
+  ],
+  "grenze": "Gemessen ist die EINGABESEITE (Aufgabentexte). Der Aufschlag auf der Ausgabeseite (erzeugte Gedankenspuren) folgt aus der Hauptkampagne; andere Tokenizer verschieben die Absolutwerte (Petrov et al. 2023: Richtung über Tokenizer hinweg stabil)."
+}

@@ -1,0 +1,27 @@
+\begin{table}[H]
+  \centering
+  \caption[Token-Kosten je Bedingung]{Token-Kosten je Versuchsbedingung in Token pro Einzellauf. Neben dem Mittelwert werden Median und Streumaße ausgewiesen, da Token-Verteilungen rechtsschief sind; Ausreißer sind nicht gekappt. „Reasoning“ und „Übersetzung“ bezeichnen die Ausgabetoken der jeweiligen Stufe, „gesamt“ alle Token eines Laufs (Ein- und Ausgabe beider Stufen). Bedingungen ohne Übersetzungsschritt weisen dort null Token aus. Alle Kennzahlen werden ausschließlich über die \emph{terminierenden} Läufe gebildet (\texttt{finish\_reason} $\neq$ \texttt{length}); gekürzte Läufe sind am Token-Limit rechtszensiert und bleiben ausgeschlossen (Terminierungsrate in \autoref{tab:stichprobe}). Quelle: Eigene Darstellung.}
+  \label{tab:token}
+  \small
+  \begin{tabular}{lllrrrr}
+    \toprule
+    \textbf{Nr.} & \textbf{Bedingung} & \textbf{Größe} & \textbf{Mittelw.} & \textbf{Median} & \textbf{SD} & \textbf{IQR} \\
+    \midrule
+    1 & nativ Deutsch & Reasoning (out) & 3 986 & 3 434 & 2 441 & 2 883 \\
+     &  & Übersetzung (out) & 0 & 0 & 0 & 0 \\
+     &  & gesamt (in+out) & 4 155 & 3 596 & 2 447 & 2 893 \\
+    \midrule
+    2 & Englisch-Pivot & Reasoning (out) & 4 168 & 2 082 & 5 090 & 3 772 \\
+     &  & Übersetzung (out) & 449 & 417 & 190 & 236 \\
+     &  & gesamt (in+out) & 5 243 & 3 158 & 5 359 & 4 076 \\
+    \midrule
+    3 & gemischt & Reasoning (out) & 2 941 & 1 889 & 2 695 & 1 849 \\
+     &  & Übersetzung (out) & 0 & 0 & 0 & 0 \\
+     &  & gesamt (in+out) & 3 092 & 2 051 & 2 702 & 1 878 \\
+    \midrule
+    4 & native englische Referenz & Reasoning (out) & 3 412 & 1 830 & 3 893 & 3 253 \\
+     &  & Übersetzung (out) & 0 & 0 & 0 & 0 \\
+     &  & gesamt (in+out) & 3 525 & 1 946 & 3 900 & 3 260 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

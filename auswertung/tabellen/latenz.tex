@@ -1,0 +1,27 @@
+\begin{table}[H]
+  \centering
+  \caption[Latenz je Bedingung und Verarbeitungsstufe]{Latenz je Versuchsbedingung und Verarbeitungsstufe in Millisekunden pro Einzellauf. Neben dem Mittelwert werden Median und Streumaße ausgewiesen, da Latenzverteilungen rechtsschief sind; Ausreißer sind nicht gekappt. Die Latenz ist eng an die Zahl der erzeugten Token gekoppelt, da die Ausgabe autoregressiv Token für Token entsteht. Wie bei den Token-Kosten werden alle Kennzahlen nur über die \emph{terminierenden} Läufe gebildet (\texttt{finish\_reason} $\neq$ \texttt{length}); gekürzte Läufe bleiben ausgeschlossen. Quelle: Eigene Darstellung.}
+  \label{tab:latenz}
+  \small
+  \begin{tabular}{lllrrrr}
+    \toprule
+    \textbf{Nr.} & \textbf{Bedingung} & \textbf{Stufe} & \textbf{Mittelw.} & \textbf{Median} & \textbf{SD} & \textbf{IQR} \\
+    \midrule
+    1 & nativ Deutsch & Übersetzung & 0 & 0 & 0 & 0 \\
+     &  & Reasoning & 109 696 & 94 447 & 66 228 & 77 441 \\
+     &  & gesamt & 109 713 & 94 462 & 66 235 & 77 448 \\
+    \midrule
+    2 & Englisch-Pivot & Übersetzung & 17 214 & 16 295 & 5 246 & 6 540 \\
+     &  & Reasoning & 115 168 & 57 971 & 140 614 & 100 634 \\
+     &  & gesamt & 132 399 & 74 942 & 144 436 & 105 712 \\
+    \midrule
+    3 & gemischt & Übersetzung & 0 & 0 & 0 & 0 \\
+     &  & Reasoning & 81 639 & 53 342 & 73 206 & 49 479 \\
+     &  & gesamt & 81 651 & 53 352 & 73 213 & 49 483 \\
+    \midrule
+    4 & native englische Referenz & Übersetzung & 0 & 0 & 0 & 0 \\
+     &  & Reasoning & 94 558 & 51 688 & 106 843 & 86 904 \\
+     &  & gesamt & 94 571 & 51 696 & 106 855 & 86 917 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

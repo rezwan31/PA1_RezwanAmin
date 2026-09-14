@@ -1,0 +1,89 @@
+{
+  "run_id": "vorstudie_20260722T131648Z_e8d08981",
+  "mock": false,
+  "created_utc": "2026-07-22T13:43:51.074537+00:00",
+  "model_id": "qwen3.5-9b",
+  "config_hash": "e8d08981c6098b8d4721b0c85e60b8a8e0b54bb44afd09fda7d338dd2ceb6ba0",
+  "modell_laufzeit_vorher": {
+    "quantisierung": "Q6_K",
+    "architektur": "qwen35",
+    "format": "gguf",
+    "publisher": "lmstudio-community",
+    "max_context_length": 262144,
+    "loaded_context_length": 65536,
+    "quelle": "http://127.0.0.1:1234/api/v0/models"
+  },
+  "modell_laufzeit_nachher": {
+    "quantisierung": "Q6_K",
+    "architektur": "qwen35",
+    "format": "gguf",
+    "publisher": "lmstudio-community",
+    "max_context_length": 262144,
+    "loaded_context_length": 65536,
+    "quelle": "http://127.0.0.1:1234/api/v0/models"
+  },
+  "modell_laufzeit_unveraendert": true,
+  "prompt_version": "v2-2026-07-21",
+  "sampling": {
+    "temperature_translation": 0.0,
+    "reasoning_effort_translation": "none",
+    "temperature_reasoning": 0.6,
+    "top_p_reasoning": 0.95,
+    "top_k_reasoning": 20,
+    "min_p_reasoning": 0.0,
+    "presence_penalty_reasoning": 0.0,
+    "repetition_penalty_reasoning": 1.0,
+    "quelle_sampling": "Modellkarte Qwen/Qwen3.5-9B, Best Practices, Thinking-Mode, general tasks (abgerufen 16.07.2026; archiviert als Quellen/qwen35card9b2026.md)",
+    "seed_base": 20260713,
+    "seed_je_durchlauf": [
+      20260713
+    ],
+    "max_tokens_reasoning": 32768
+  },
+  "conditions": [
+    "1_nativ_de",
+    "4_referenz_en"
+  ],
+  "n_runs": 1,
+  "n_tasks_per_condition": 6,
+  "sprachverifikation": {
+    "verfahren": "py3langid (naiver Bayes ueber Byte-n-Gramme, 97 Sprachen)",
+    "verfahren_version": "v2-2026-07-17-anteil",
+    "verfuegbar": true,
+    "min_trace_chars": 60,
+    "sprachraum": "nicht eingeschraenkt (97 Sprachen)",
+    "messgroessen": "Gesamtlabel der Spur (dominierende Sprache) UND zeichengewichteter Anteil der Zielsprache ueber Absaetze (Code-Switching innerhalb der Spur)",
+    "paket_version": "0.3.0",
+    "anzahl_sprachen": 97
+  },
+  "datensatz": {
+    "bezogen_utc": "2026-07-13T19:07:52.689438+00:00",
+    "quelle": "github",
+    "sha256": {
+      "mgsm_de.tsv": "4dfea30fede44b813e2e496f5f0534049e83c7cc8aed6e00600b30ec62053626",
+      "mgsm_en.tsv": "50021d0f28cc957edcb44e7806425b1c7fbd648ddcb9e0a8ec689d10e57d40fa"
+    }
+  },
+  "komplexitaet": {
+    "erzeugt_utc": "2026-07-16T10:15:56.593908+00:00",
+    "quelle_sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+    "mass": null,
+    "verteilung_stufen": {
+      "niedrig": 78,
+      "mittel": 116,
+      "hoch": 56
+    }
+  },
+  "rohdaten": {
+    "csv": "runs_vorstudie_20260722T131648Z_e8d08981.csv",
+    "csv_sha256": "88206be4236178564a11f85cad286f6a7b06db48b75c8f03260fcdd5fb6a4bfb"
+  },
+  "note": "Echter Messlauf.",
+  "rows_written": 12,
+  "rows_with_error": 0,
+  "rows_lang_verification_failed": 4,
+  "rows_truncated": 0,
+  "modelle_im_log": [
+    "qwen3.5-9b"
+  ]
+}

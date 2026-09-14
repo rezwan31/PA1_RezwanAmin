@@ -1,0 +1,17 @@
+\begin{table}[H]
+  \centering
+  \caption[Güte des Übersetzungsschritts im Englisch-Pivot]{Güte der beiden Übersetzungsschritte in Bedingung~2. Die Hinrichtung wird referenzbasiert gegen das englische GSM8K-Original bewertet (Modell \texttt{Unbabel/wmt22-comet-da}); für die Rückrichtung existiert keine Referenz, geprüft wird dort der Erhalt der numerischen Lösung (\autoref{sec:metriken-pipeline}). Bewertet sind alle Aufgaben mit Übersetzung (Vollerhebung), nach Komplexitätsstufe aufgeschlüsselt. Quelle: Eigene Darstellung.}
+  \label{tab:uebersetzungsqualitaet}
+  \small
+  \begin{tabular}{llrrrr}
+    \toprule
+    \textbf{Schritt} & \textbf{Maß} & \textbf{$n$} & \textbf{Mittel} & \textbf{Median} & \textbf{Spanne} \\
+    \midrule
+    Übersetzung DE$\rightarrow$EN & COMET (referenzbasiert) & 250 & 0,879 & 0,879 & 0,799--0,958 \\
+    \quad davon niedrig & COMET & 78 & 0,883 & 0,885 & 0,822--0,952 \\
+    \quad davon mittel & COMET & 116 & 0,878 & 0,877 & 0,799--0,951 \\
+    \quad davon hoch & COMET & 56 & 0,875 & 0,876 & 0,803--0,958 \\
+    Rückübersetzung EN$\rightarrow$DE & Zahl-Erhalt & 749 & \multicolumn{3}{c}{98,8 \% (740 von 749)} \\
+    \bottomrule
+  \end{tabular}
+\end{table}

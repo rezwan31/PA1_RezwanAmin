@@ -1,0 +1,1318 @@
+{
+  "erzeugt_utc": "2026-07-16T10:15:56.593908+00:00",
+  "quelle": {
+    "url": "https://raw.githubusercontent.com/openai/grade-school-math/master/grade_school_math/data/test.jsonl",
+    "sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+    "bytes": 749738,
+    "lizenz": "MIT (openai/grade-school-math)",
+    "aufgaben_im_testset": 1319
+  },
+  "mass": {
+    "verwendet": "Zahl der Loesungsschritte = Zeilen der GSM8K-Referenzloesung ohne die Ergebniszeile (####)",
+    "validierung": {
+      "spanne_laut_quelle": [
+        2,
+        8
+      ],
+      "belege": [
+        "Cobbe et al. 2021, S. 3: 'These problems take between 2 and 8 steps to solve'",
+        "Shi et al. 2023: 'Each problem requires two to eight steps to solve according to the official solution'"
+      ],
+      "spanne_gemessen": [
+        2,
+        8
+      ],
+      "aufgaben_ausserhalb": 0
+    },
+    "verworfen": {
+      "mass": "Zahl der Taschenrechner-Annotationen <<...>>",
+      "grund": "Laut Cobbe et al. 2021, S. 17 (Anhang C) maschinell erzeugt und unvollstaendig ('not uncommon for it to ignore some lines that could be annotated'). Messung bestaetigt: Spanne 0-7, 16 Aufgaben ausserhalb der Quellen-Spanne, bei 53 Aufgaben zu wenig gezaehlt."
+    },
+    "stufen": {
+      "niedrig": "<= 2",
+      "mittel": "3-4",
+      "hoch": ">= 5"
+    }
+  },
+  "zuordnung": {
+    "verfahren": "normalisierter englischer Aufgabentext; zusaetzlich Abgleich der numerischen Loesung",
+    "treffer": 250,
+    "erwartet": 250
+  },
+  "verteilung_schritte": {
+    "2": 78,
+    "3": 61,
+    "4": 55,
+    "5": 29,
+    "6": 13,
+    "7": 13,
+    "8": 1
+  },
+  "verteilung_stufen": {
+    "niedrig": 78,
+    "mittel": 116,
+    "hoch": 56
+  },
+  "verteilung_annotationen_gegenprobe": {
+    "0": 4,
+    "1": 12,
+    "2": 86,
+    "3": 58,
+    "4": 51,
+    "5": 23,
+    "6": 10,
+    "7": 6
+  },
+  "by_index": {
+    "000": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "001": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "002": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "003": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "004": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "005": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 5
+    },
+    "006": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "007": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "008": {
+      "schritte": 7,
+      "stufe": "hoch",
+      "annotationen": 7
+    },
+    "009": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 5
+    },
+    "010": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 5
+    },
+    "011": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "012": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "013": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 2
+    },
+    "014": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 4
+    },
+    "015": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "016": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "017": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "018": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "019": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "020": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "021": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "022": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "023": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "024": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 0
+    },
+    "025": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 5
+    },
+    "026": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 1
+    },
+    "027": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 1
+    },
+    "028": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "029": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 2
+    },
+    "030": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "031": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "032": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "033": {
+      "schritte": 6,
+      "stufe": "hoch",
+      "annotationen": 2
+    },
+    "034": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 2
+    },
+    "035": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "036": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "037": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "038": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 5
+    },
+    "039": {
+      "schritte": 7,
+      "stufe": "hoch",
+      "annotationen": 6
+    },
+    "040": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "041": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "042": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "043": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 2
+    },
+    "044": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "045": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 4
+    },
+    "046": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 1
+    },
+    "047": {
+      "schritte": 6,
+      "stufe": "hoch",
+      "annotationen": 6
+    },
+    "048": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "049": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "050": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "051": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "052": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "053": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "054": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "055": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "056": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "057": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "058": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 2
+    },
+    "059": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "060": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "061": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "062": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 2
+    },
+    "063": {
+      "schritte": 6,
+      "stufe": "hoch",
+      "annotationen": 6
+    },
+    "064": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "065": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "066": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 5
+    },
+    "067": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "068": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "069": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "070": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "071": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "072": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "073": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "074": {
+      "schritte": 7,
+      "stufe": "hoch",
+      "annotationen": 4
+    },
+    "075": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 5
+    },
+    "076": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 5
+    },
+    "077": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 2
+    },
+    "078": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 5
+    },
+    "079": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "080": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "081": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 2
+    },
+    "082": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "083": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "084": {
+      "schritte": 6,
+      "stufe": "hoch",
+      "annotationen": 3
+    },
+    "085": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "086": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "087": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "088": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 0
+    },
+    "089": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "090": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "091": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "092": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 2
+    },
+    "093": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "094": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "095": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "096": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "097": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "098": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 1
+    },
+    "099": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "100": {
+      "schritte": 6,
+      "stufe": "hoch",
+      "annotationen": 6
+    },
+    "101": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "102": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "103": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "104": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "105": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "106": {
+      "schritte": 6,
+      "stufe": "hoch",
+      "annotationen": 6
+    },
+    "107": {
+      "schritte": 7,
+      "stufe": "hoch",
+      "annotationen": 2
+    },
+    "108": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "109": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "110": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "111": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "112": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "113": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "114": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 1
+    },
+    "115": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 3
+    },
+    "116": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "117": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "118": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "119": {
+      "schritte": 7,
+      "stufe": "hoch",
+      "annotationen": 4
+    },
+    "120": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "121": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "122": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 5
+    },
+    "123": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "124": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "125": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "126": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "127": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "128": {
+      "schritte": 6,
+      "stufe": "hoch",
+      "annotationen": 6
+    },
+    "129": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "130": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "131": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "132": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "133": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "134": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "135": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 1
+    },
+    "136": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 0
+    },
+    "137": {
+      "schritte": 6,
+      "stufe": "hoch",
+      "annotationen": 5
+    },
+    "138": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 5
+    },
+    "139": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "140": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 2
+    },
+    "141": {
+      "schritte": 7,
+      "stufe": "hoch",
+      "annotationen": 1
+    },
+    "142": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "143": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "144": {
+      "schritte": 7,
+      "stufe": "hoch",
+      "annotationen": 7
+    },
+    "145": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "146": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "147": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "148": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "149": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "150": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 5
+    },
+    "151": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 4
+    },
+    "152": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "153": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 5
+    },
+    "154": {
+      "schritte": 7,
+      "stufe": "hoch",
+      "annotationen": 7
+    },
+    "155": {
+      "schritte": 6,
+      "stufe": "hoch",
+      "annotationen": 6
+    },
+    "156": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "157": {
+      "schritte": 8,
+      "stufe": "hoch",
+      "annotationen": 6
+    },
+    "158": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "159": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "160": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 1
+    },
+    "161": {
+      "schritte": 7,
+      "stufe": "hoch",
+      "annotationen": 7
+    },
+    "162": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "163": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "164": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "165": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "166": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "167": {
+      "schritte": 6,
+      "stufe": "hoch",
+      "annotationen": 2
+    },
+    "168": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "169": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "170": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "171": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "172": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 5
+    },
+    "173": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "174": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 2
+    },
+    "175": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 5
+    },
+    "176": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 1
+    },
+    "177": {
+      "schritte": 7,
+      "stufe": "hoch",
+      "annotationen": 7
+    },
+    "178": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "179": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "180": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "181": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "182": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "183": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "184": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 0
+    },
+    "185": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "186": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 4
+    },
+    "187": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "188": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "189": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "190": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "191": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "192": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 5
+    },
+    "193": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "194": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "195": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "196": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "197": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "198": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 5
+    },
+    "199": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 5
+    },
+    "200": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "201": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "202": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "203": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "204": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "205": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "206": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 5
+    },
+    "207": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "208": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "209": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 4
+    },
+    "210": {
+      "schritte": 6,
+      "stufe": "hoch",
+      "annotationen": 6
+    },
+    "211": {
+      "schritte": 7,
+      "stufe": "hoch",
+      "annotationen": 1
+    },
+    "212": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "213": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "214": {
+      "schritte": 7,
+      "stufe": "hoch",
+      "annotationen": 2
+    },
+    "215": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "216": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "217": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "218": {
+      "schritte": 7,
+      "stufe": "hoch",
+      "annotationen": 7
+    },
+    "219": {
+      "schritte": 6,
+      "stufe": "hoch",
+      "annotationen": 3
+    },
+    "220": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "221": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "222": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "223": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "224": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "225": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "226": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "227": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "228": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "229": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "230": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 5
+    },
+    "231": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "232": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 1
+    },
+    "233": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "234": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 4
+    },
+    "235": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "236": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "237": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 1
+    },
+    "238": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "239": {
+      "schritte": 4,
+      "stufe": "mittel",
+      "annotationen": 2
+    },
+    "240": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "241": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "242": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 5
+    },
+    "243": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "244": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 2
+    },
+    "245": {
+      "schritte": 3,
+      "stufe": "mittel",
+      "annotationen": 3
+    },
+    "246": {
+      "schritte": 5,
+      "stufe": "hoch",
+      "annotationen": 5
+    },
+    "247": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "248": {
+      "schritte": 2,
+      "stufe": "niedrig",
+      "annotationen": 2
+    },
+    "249": {
+      "schritte": 6,
+      "stufe": "hoch",
+      "annotationen": 6
+    }
+  }
+}
